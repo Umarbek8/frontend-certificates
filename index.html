@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101014">
+  <meta name="description" content="Verify independent Frontend Development course completion records issued by Umarbek Hotamaliyev.">
+  <title>Certificate Verification | Umarbek Hotamaliyev</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="brand">
+      <div class="monogram">&lt;/&gt;</div>
+      <div><strong>UMARBEK HOTAMALIYEV</strong><span>INDEPENDENT FRONTEND INSTRUCTOR</span></div>
+    </header>
+    <section class="panel">
+      <p class="eyebrow">CREDENTIAL VALIDATION</p>
+      <h1>Certificate<br>Verification</h1>
+      <p class="intro">Enter the certificate ID or open this page using the QR code printed on the certificate.</p>
+      <form id="lookup">
+        <label class="sr-only" for="certId">Certificate ID</label>
+        <input id="certId" name="certId" autocomplete="off" placeholder="e.g. FED-2026-001" required>
+        <button type="submit">Verify certificate</button>
+      </form>
+      <div id="result" aria-live="polite"></div>
+    </section>
+    <footer>
+      This page verifies an independent course-completion record issued by the instructor.
+      It is not a government-issued qualification and does not indicate state accreditation.
+    </footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
